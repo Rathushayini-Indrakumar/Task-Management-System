@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Project",
+    "\\Project\\Project",
+    "\\Project\\Project\\Task Management System",
+    "\\Project\\Project\\Task Management System\\Task Management System",
+    "\\Project\\Project\\Task Management System\\Task Management System\\Controllers"
+  ],
+  "SelectedNode": "\\Project\\Project\\Task Management System\\Task Management System\\Controllers\\TaskController.cs",
+  "PreviewInSolutionExplorer": false
+}

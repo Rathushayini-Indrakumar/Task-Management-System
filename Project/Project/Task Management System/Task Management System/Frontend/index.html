@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Task Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <h1>Task Management System</h1>
+
+
+    <div class="container">
+
+
+        <h2>Add User</h2>
+
+
+        <input id="userName"
+               placeholder="User Name">
+
+
+        <input id="email"
+               placeholder="Email">
+
+
+        <button onclick="addUser()">
+            Add User
+        </button>
+
+
+
+        <hr>
+
+
+
+        <h2>Add Task</h2>
+
+
+        <input id="title"
+               placeholder="Task Title">
+
+
+        <input id="description"
+               placeholder="Description">
+
+
+        <select id="status">
+
+            <option value="">
+                Select Status
+            </option>
+
+            <option value="Pending">
+                Pending
+            </option>
+
+            <option value="In Progress">
+                In Progress
+            </option>
+
+            <option value="Completed">
+                Completed
+            </option>
+
+        </select>
+
+
+        <select id="userId">
+
+            <option value="">
+                Select UserID
+            </option>
+
+        </select>
+
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+
+    </div>
+
+
+
+
+    <h2>Users</h2>
+
+    <div id="users"></div>
+
+
+
+
+    <h2>Tasks</h2>
+
+    <div id="tasks"></div>
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
